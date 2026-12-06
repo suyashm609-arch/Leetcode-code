@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3701-compute-alternating-sum) |
 ## String
 |  |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3110-score-of-a-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3110-score-of-a-string) |
 | [3174-clear-digits](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3941-password-strength](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3941-password-strength) |
@@ -559,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/suyashm609-arch/Leetcode-code/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bubble Sort
 |  |
 | ------- |
