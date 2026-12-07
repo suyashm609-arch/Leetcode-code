@@ -547,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0224-basic-calculator](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0224-basic-calculator) |
 | [0678-valid-parenthesis-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0856-score-of-parentheses) |
@@ -679,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [1254-number-of-closed-islands](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1254-number-of-closed-islands) |
 | [1306-jump-game-iii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1306-jump-game-iii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -715,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/suyashm609-arch/Leetcode-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -736,6 +739,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
