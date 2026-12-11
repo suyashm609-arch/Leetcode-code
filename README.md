@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0137-single-number-ii) |
@@ -701,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0040-combination-sum-ii) |
+| [0078-subsets](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0089-gray-code) |
 | [0301-remove-invalid-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0301-remove-invalid-parentheses) |
 ## Counting Sort
