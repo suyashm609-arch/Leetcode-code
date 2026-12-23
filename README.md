@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0002-add-two-numbers) |
+| [0043-multiply-strings](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0048-rotate-image) |
 | [0089-gray-code](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0089-gray-code) |
 | [0171-excel-sheet-column-number](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0171-excel-sheet-column-number) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0043-multiply-strings) |
 | [0537-complex-number-multiplication](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0537-complex-number-multiplication) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1688-count-of-matches-in-tournament](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1688-count-of-matches-in-tournament) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0043-multiply-strings) |
 | [0115-distinct-subsequences](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0171-excel-sheet-column-number) |
