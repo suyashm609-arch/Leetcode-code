@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0160-intersection-of-two-linked-lists) |
@@ -494,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0048-rotate-image) |
 | [0064-minimum-path-sum](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0073-set-matrix-zeroes) |
 | [0835-image-overlap](https://github.com/suyashm609-arch/Leetcode-code/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1254-number-of-closed-islands) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suyashm609-arch/Leetcode-code/tree/master/1380-lucky-numbers-in-a-matrix) |
